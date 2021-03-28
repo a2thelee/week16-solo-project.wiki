@@ -15,10 +15,8 @@ If logged out, a login form (with a signup button) will pop up on the user's scr
 #### Venue page of venue{id}
 This page displays the information for a currently selected venue
 - `GET /venues/:id`
-- `POST /venues/:id` //deletes venue, redirects to /venues
 
 ### `venues/:id/reviews`
 #### Review page of venues{id}
 This page displays all the reviews for a specific venue
-- `GET /tasks/:id`
-- `POST /venues/:id/reviews` //
+- `GET /venues/:id/reviews`
