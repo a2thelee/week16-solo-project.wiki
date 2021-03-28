@@ -3,7 +3,7 @@
 ## 1. New account creation, log in, log out, and guest/demo login
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
-- Users are limited to what they can use without being signed in (can't make reservations/leave reviews).
+- Users are limited to what they can use without being signed in (can't access venue info/make reservations/leave reviews).
 - Users that are not logged in will be redirected to a login form when trying to access features
 
 ## 2. Venues
