@@ -3,6 +3,7 @@
 ### `/`
 #### Home page
 This page renders the home page regardless if a user is logged in or not.
+A list of venues would be rendered on the home page with their information (defined later, but maybe ratings and reviews. NOT location) displayed
 - `GET /`
 ___
 ### `/venues`
