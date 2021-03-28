@@ -13,6 +13,6 @@
 - be able to create a a venue (state, city, description, max occupancy)
 - be able to delete a venue
 
-##3. Reviews
+## 3. Reviews
 - Users will be able to read reviews of venues
 - Users will be able to submit, edit, and/or delete their own reviews of a venue
