@@ -2,31 +2,12 @@
 
 ### `/`
 #### Home page
-This page redirects to the "/projects" page if a user is logged in, or redirects to login or signup page
+This page renders the home page regardless if a user is logged in or not.
 - `GET /`
 ___
-### `USERS`
-### `/user/login`
-#### Log in page
-This page displays a log in form
-- `GET /login`
-- `POST /login`
-
-### `/user/logout`
-#### Logout button
-This button redirects to / and logs the user out
-- `POST /logout`
-
-### `/user`
-#### Sign up page
-This page displays a sign up form
-- `GET /`
-- `POST /`
-___
-
-### `/projects`
-#### Project Home Page
-This page displays the home page whether a user is logged in or not
+### `/venues`
+#### Venues Home Page
+If logged in, this page displays the a list of venues for the user to choose from. 
 - `GET /projects`
 
 ### `/projects/:id`
