@@ -8,7 +8,6 @@
 - Users that are not logged in will be redirected to a login form when trying to access features
 
 ## 2. Venues
-- Users will be able to see a list venues
 - Users will be able to see the locations of the closest venues to them after their geographical location has been identified (google maps api?)
 - Users will be able to click on a location and see information associated with that location and make a reservation
 - be able to create a venue (state, city, description, max occupancy) BONUS
