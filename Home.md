@@ -4,8 +4,11 @@ Tired of virtual gaming? Do you miss taking on the big bad alongside your advent
 
 ___
 ## [Features](https://github.com/a2thelee/week16-solo-project/wiki/Features)
+A list of features
 ___
 ## [Frontend Routes](https://github.com/a2thelee/week16-solo-project/wiki/Front-End-Routes)
+Frontend routes
 ___
 ## [API Routes](https://github.com/a2thelee/week16-solo-project/wiki/API-Routes)
+API routes
 
