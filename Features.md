@@ -11,9 +11,12 @@
 - Users will be able to see a list venues
 - Users will be able to see the locations of the closest venues to them after inputting their geographical location (google maps api?)
 - Users will be able to click on a location and see information associated with that location and make a reservation
-- be able to create a a venue (state, city, description, max occupancy) BONUS
+- be able to create a venue (state, city, description, max occupancy) BONUS
 - be able to delete a venue BONUS
 
 ## 3. Reviews
 - Users will be able to read reviews of venues
 - Users will be able to submit, edit, and/or delete their own reviews of a venue
+
+## 4. Search
+- 
