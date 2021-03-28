@@ -18,4 +18,4 @@
 - Users will be able to submit, edit, and/or delete their own reviews of a venue
 
 ## 4. Search
-- 
+- Users can search for a location based on input details (max guests, location, date, etc.)
