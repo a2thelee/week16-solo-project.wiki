@@ -7,16 +7,18 @@ This page renders the home page regardless if a user is logged in or not.
 ___
 ### `/venues`
 #### Venues Home Page
-If logged in, this page displays the a list of venues for the user to choose from. 
-- `GET /projects`
+If logged in, this page displays the a list of venues for the user to choose from.
+If logged out, a login form (with a signup button) will pop up on the user's screen 
+- `GET /Venues`
 
-### `/projects/:id`
-#### Project page of Project {id}
-This page displays the current tasks for Project {id}
-- `GET /projects/:id`
-- `POST /projects/:id` //deletes project, redirects to /projects
+### `/venues/:id`
+#### Venue page of venue{id}
+This page displays the information for a currently selected venue
+- `GET /venues/:id`
+- `POST /venues/:id` //deletes venue, redirects to /venues
 
-### `/tasks/:id`
-#### Task page of Task {id}
-This page displays the current tasks of Task {id} and associated notes
+### `venues/:id/reviews`
+#### Review page of venues{id}
+This page displays all the reviews for a specific venue
 - `GET /tasks/:id`
+- `POST /venues/:id/reviews` //
