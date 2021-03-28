@@ -7,7 +7,7 @@ ___
 A list of features
 ___
 ## [Routes](https://github.com/a2thelee/week16-solo-project/wiki/Routes)
-Frontend routes
+Routes
 ___
 ## [API Routes](https://github.com/a2thelee/week16-solo-project/wiki/API-Routes)
 API routes
