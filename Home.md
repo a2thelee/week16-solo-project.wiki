@@ -6,7 +6,7 @@ ___
 ## [Features](https://github.com/a2thelee/week16-solo-project/wiki/Features)
 A list of features
 ___
-## [Routes](https://github.com/a2thelee/week16-solo-project/wiki/Front-End-Routes)
+## [Routes](https://github.com/a2thelee/week16-solo-project/wiki/Routes)
 Frontend routes
 ___
 ## [API Routes](https://github.com/a2thelee/week16-solo-project/wiki/API-Routes)
