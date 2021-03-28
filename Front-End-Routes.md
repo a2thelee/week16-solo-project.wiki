@@ -6,7 +6,7 @@ This page renders the home page regardless if a user is logged in or not.
 - `GET /`
 ___
 ### `/venues`
-#### Venues Home Page
+#### Venues Page
 If logged in, this page displays the a list of venues for the user to choose from.
 If logged out, a login form (with a signup button) will pop up on the user's screen 
 - `GET /Venues`
