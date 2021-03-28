@@ -6,4 +6,6 @@ ___
 ## [Features](https://github.com/a2thelee/week16-solo-project/wiki/Features)
 ___
 ## [Frontend Routes](https://github.com/a2thelee/week16-solo-project/wiki/Front-End-Routes)
+___
+## [API Routes](https://github.com/a2thelee/week16-solo-project/wiki/API-Routes)
 
