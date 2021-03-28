@@ -16,7 +16,7 @@ If logged out, a login form (with a signup button) will pop up on the user's scr
 This page displays the information for a currently selected venue
 - `GET /venues/:id`
 
-### `venues/:id/reviews`
+### `/venues/:id/reviews`
 #### Review page of venues{id}
 This page displays all the reviews for a specific venue
 - `GET /venues/:id/reviews`
