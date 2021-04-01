@@ -20,3 +20,6 @@ This web app uses the following API routes to dynamically update the page to cre
 - `GET /` (Fetches and renders the homepage)
 - `POST /search` (Initiates search and renders a list of results)
 
+### /api/reservations
+- `POST /api/reservations` (create a reservation with userId and venueId)
+
